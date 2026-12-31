@@ -2,7 +2,7 @@
 using namespace std;
 void NToOne(int n) {
     if (n == 0) return;   // never forget to write the base case man
-    cout << n << '\n';
+    cout << n << " ";
     NToOne(n - 1);
 }
 int main() {
